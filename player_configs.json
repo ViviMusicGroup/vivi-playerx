@@ -742,6 +742,12 @@
       "nClass": "nd",
       "sts": 20780,
       "aliases": []
+    },
+    "e7620c75": {
+      "sig": "JA(24,6562,FA(64,4704,INPUT))",
+      "nClass": "Mm",
+      "sts": 20786,
+      "aliases": []
     }
   }
 }
