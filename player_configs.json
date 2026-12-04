@@ -754,6 +754,12 @@
       "nClass": "nn",
       "sts": 20787,
       "aliases": []
+    },
+    "05692067": {
+      "sig": "Ea(9,1545,Fa(25,7487,INPUT))",
+      "nClass": "Ca",
+      "sts": 20788,
+      "aliases": []
     }
   }
 }
