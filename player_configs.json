@@ -760,6 +760,12 @@
       "nClass": "Ca",
       "sts": 20788,
       "aliases": []
+    },
+    "4478f82b": {
+      "sig": "Ka(10,8754,La(4,53,INPUT))",
+      "nClass": "Ja",
+      "sts": 20789,
+      "aliases": []
     }
   }
 }
