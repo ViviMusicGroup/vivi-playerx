@@ -790,6 +790,12 @@
       "nClass": "op",
       "sts": 20795,
       "aliases": []
+    },
+    "6a2b8527": {
+      "sig": "fm(9,3274,gm(3,1195,INPUT))",
+      "nClass": "Xo",
+      "sts": 20796,
+      "aliases": []
     }
   }
 }
