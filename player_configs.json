@@ -796,6 +796,12 @@
       "nClass": "Xo",
       "sts": 20796,
       "aliases": []
+    },
+    "fa0822aa": {
+      "sig": "yb(1,4906,zb(9,5982,INPUT))",
+      "nClass": "wb",
+      "sts": 20800,
+      "aliases": []
     }
   }
 }
