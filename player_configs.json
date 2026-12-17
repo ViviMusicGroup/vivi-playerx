@@ -808,6 +808,12 @@
       "nClass": "$d",
       "sts": 20801,
       "aliases": []
+    },
+    "32ecd6ef": {
+      "sig": "Eu(2,1942,Yo(25,8847,INPUT))",
+      "nClass": "qL",
+      "sts": 20802,
+      "aliases": []
     }
   }
 }
